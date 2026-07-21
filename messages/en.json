@@ -1,0 +1,38 @@
+{
+  "Header": {
+    "headeritem_1": "Home",
+    "headeritem_2": "Skills",
+    "headeritem_3": "About",
+    "headeritem_4": "Contact"
+  },
+  "HomePage": {
+    "title": "This is your Fronted Developer",
+    "title_span": "ARTAK SAGATELYAN",
+    "subtitle": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+    "main_button": "Discuss for Projects",
+    "main_link": "View Portfolios",
+    "circle_text": "100% skiled in Frontent Dev",
+    "skill_title": "Technical",
+    "skill_title_span": "Arsenal",
+    "skill_subtitle": "Tools I use to build the web",
+    "about_title": "Me",
+    "about_title_span": "About",
+    "about_subtitle1": "I am a passionate frontend engineer specializing in React, Next.js, and modern web technologies. I build interfaces that are not just functional, but feel alive.",
+    "about_subtitle2": "With a deep understanding of HTML, CSS, and JavaScript, I bridge the gap between design and engineering to create pixel-perfect, accessible, and performant applications.",
+    "work_process_title": "process",
+    "work_process_title_span": "My work",
+    "work_process_subtitle": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.",
+    "work_process_card_1": "Empathize",
+    "work_process_card_2": "Define",
+    "work_process_card_3": "Ideate",
+    "work_process_card_4": "Prototype",
+    "work_process_card_5": "Qualitative test",
+    "work_process_card_6": "Quantitative test",
+    "contact_title": "Touch",
+    "contact_title_span": "Get In",
+    "contact_name_input": "Name",
+    "contact_email_input": "Email",
+    "contact_textarea": "Message",
+    "contact_button": "Send Message"
+  }
+}
