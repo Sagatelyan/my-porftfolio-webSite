@@ -41,7 +41,7 @@ export default function ContactInputs() {
           type="text"
           id={"name"}
           placeholder={lang("contact_name_input")}
-          className="border-1 px-5 py-3 max-w-150 border-accent text-[14px] sm:text-[16px]  outline-none transition duration-300 text-white focus:border-cyan-400/70"
+          className="border-1 px-5 py-3 max-w-150 text-[14px] sm:text-[16px] outline-none transition duration-300 dark:text-white focus:border-blue-600/90 dark:focus:border-cyan-400/70"
           onChange={(e) => setName(e.target.value)}
         />
       </div>
@@ -56,7 +56,7 @@ export default function ContactInputs() {
           type="email"
           id={"email"}
           placeholder={lang("contact_email_input")}
-          className="border-1 px-5 py-3 max-w-150 border-accent text-[14px] sm:text-[16px]  outline-none transition duration-300 text-white focus:border-cyan-400/70"
+          className="border-1 px-5 py-3 max-w-150 text-[14px] sm:text-[16px] outline-none transition duration-300 dark:text-white focus:border-blue-600/90 dark:focus:border-cyan-400/70"
           onChange={(e) => setEmail(e.target.value)}
         />
       </div>
@@ -71,7 +71,7 @@ export default function ContactInputs() {
           id="Message"
           placeholder={lang("contact_textarea")}
           onChange={(e) => setMessage(e.target.value)}
-          className="border-1 h-30 px-5 py-3 max-w-150 text-[14px] sm:text-[16px]  border-accent outline-none resize-none transition duration-300 text-white focus:border-cyan-400/70"
+          className="border-1 h-30 px-5 py-3 max-w-150 text-[14px] sm:text-[16px] outline-none resize-none transition duration-300 dark:text-white focus:border-blue-600/90 dark:focus:border-cyan-400/70"
         ></textarea>
       </div>
       <button
@@ -79,8 +79,8 @@ export default function ContactInputs() {
         type="submit"
         className={`max-w-150 flex items-center justify-center text-white  dark:text-black gap-2 py-3 rounded-none font-bold text-[14px] sm:text-[16px] transition duration-300 ${
           isDisabled
-            ? "bg-[#007c9584] ] cursor-not-allowed"
-            : "bg-[#0dccf2] hover:bg-[#14c8ecd0]"
+            ? "bg-[#1da4bf84] dark:bg-[#298da184] cursor-not-allowed"
+            : "bg-[#30c6e4] dark:bg-[#0dccf2] dark:hover:bg-[#14c8ecd0]"
         }`}
       >
         {lang("contact_button")}

@@ -13,7 +13,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="bg-gray-900 w-full fixed z-50 left-1/4096">
+    <header className="dark:bg-[#0e0d0d] border-b-1 border-[#E0E4E9] dark:border-[#2e2e2f] w-full fixed z-50 left-1/4096">
       <div className="">
         <HeaderMenu navItems={menuItems} />
       </div>

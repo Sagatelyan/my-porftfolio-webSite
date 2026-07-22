@@ -21,7 +21,7 @@ const SKILLS = [
   { name: "JavaScript", icon: SiJavascript, level: 92, color: "#F7DF1E" },
   { name: "TypeScript", icon: SiTypescript, level: 88, color: "#3178C6" },
   { name: "TailwindCSS", icon: SiTailwindcss, level: 90, color: "#06B6D4" },
-  { name: "Next.js", icon: SiNextdotjs, level: 87, color: "#ffffff" },
+  { name: "Next.js", icon: SiNextdotjs, level: 87, color: "" },
   { name: "React", icon: SiReact, level: 84, color: "#61DAFB" },
 ];
 
@@ -45,8 +45,8 @@ export function Skills() {
             className="text-4xl md:text-5xl font-bold mb-4"
             style={{ fontFamily: "var(--app-font-display)" }}
           >
-            {lang("skill_title")} {" "}
-            <span className="text-[#000] dark:text-[#0022ca]">
+            {lang("skill_title")}{" "}
+            <span className="text-[#0e63b8] dark:text-[#0022ca]">
               {lang("skill_title_span")}{" "}
             </span>
           </h2>

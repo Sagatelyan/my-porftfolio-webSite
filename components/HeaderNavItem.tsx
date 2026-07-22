@@ -13,7 +13,10 @@ export default function HeaderMenuItem({
 }: HeaderMenuItemProps) {
   return (
     <li className="list-none">
-      <Link href={path} className="text-sm/6 font-semibold text-white">
+      <Link
+        href={path}
+        className="text-sm/6 font-semibold text-black dark:text-white"
+      >
         {title}
       </Link>
     </li>

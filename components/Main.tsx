@@ -27,22 +27,22 @@ export default function Main() {
         <div className="relative pt-10 absolute left-0 top-[-120px] sm:top-[-90px] lg:top-[-120px]">
           <h1 className="text-3xl lg:text-5xl lg:leading-16 leading-12">
             {lang("title")} <br />
-            <span className="dark:text-[#0022ca] font-bold">
+            <span className="text-[#0e63b8] dark:text-[#0022ca] font-bold">
               {lang("title_span")}
             </span>
           </h1>
           <p className="text-base text-[#a9a9a9] mb-6">{lang("subtitle")}</p>
           <div className="flex items-center flex-col pt-5 sm:flex-row gap-8">
             <button
-              className="text-sm sm:text-[16px] cursor-pointer
-              dark:bg-[linear-gradient(93.66deg,_#194BFD_-15.33%,_#AD13FB_139.21%)]
-              px-6 py-3 rounded-3xl duration-300 hover:opacity-[0.75]"
+              className="text-sm font-bold sm:text-[16px] cursor-pointer
+              bg-[linear-gradient(93.66deg,_#194BFD_-15.33%,_#AD13FB_139.21%)]
+              px-6 py-3 rounded-3xl duration-300 hover:opacity-[0.75] text-white"
             >
               {lang("main_button")}
             </button>
             <a
               href="#"
-              className="flex items-center justify-center text-sm sm:text-[16px] gap-3 duration-400 hover:gap-5 p-3"
+              className="flex font-bold items-center justify-center text-sm sm:text-[16px] gap-3 duration-400 hover:gap-5 p-3"
             >
               {lang("main_link")} <ArrowRight />
             </a>
@@ -58,12 +58,12 @@ export default function Main() {
               w-full
               h-auto
               left-0
-              top-[-32%]
+              top-[-33%]
               select-none
               "
             />
             <motion.div
-              className="w-[50px] h-[50px] sm:h-[80px] sm:w-[70px] bg-[#2845b8]
+              className="w-[50px] h-[50px] sm:h-[80px] sm:w-[70px] bg-[#3b80c5] dark:bg-[#2845b8]
          [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%] absolute right-0 top-0"
               ref={ref}
               initial={{ scale: 0 }}
@@ -71,7 +71,7 @@ export default function Main() {
               transition={{ duration: 0.5, delay: 1 }}
             ></motion.div>
             <motion.div
-              className="h-[80px] w-[70px] bg-[#2845b8]
+              className="h-[80px] w-[70px] bg-[#3b80c5] dark:bg-[#2845b8]
          [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%] absolute bottom-45 left-[-50px] hidden sm:block
          "
               ref={ref}
@@ -80,7 +80,7 @@ export default function Main() {
               transition={{ duration: 0.8, delay: 1 }}
             ></motion.div>
             <motion.div
-              className="w-[50px] h-[50px] sm:h-[80px] sm:w-[70px] bg-[#2845b8]
+              className="w-[50px] h-[50px] sm:h-[80px] sm:w-[70px] bg-[#3b80c5] dark:bg-[#2845b8]
          [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%] absolute left-0 top-[-30px] "
               ref={ref}
               initial={{ scale: 0 }}
@@ -93,7 +93,7 @@ export default function Main() {
               className="select-none absolute left-15 bottom-35 hidden sm:block"
             />
             <div className="flex items-center justify-center items-center absolute top-15 right-[-100px]  sm:right-[-40px] sm:top-40 z-10">
-              <div className="relative">
+              <div className="relative hidden dark:block">
                 <svg viewBox="0 0 300 300" className="w-72 h-72">
                   <radialGradient
                     id="circleGradient"
@@ -146,6 +146,58 @@ export default function Main() {
                   bg-[#ffffff]
                   [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%]
                   "
+                ></div>
+              </div>
+              <div className="relative dark:hidden block">
+                <svg viewBox="0 0 300 300" className="w-72 h-72">
+                  <defs>
+                    <radialGradient id="circleGrad" cx="50%" cy="15%" r="90%">
+                      <stop offset="0%" stopColor="#AAB6FF" />
+                      <stop offset="45%" stopColor="#6E7CFF" />
+                      <stop offset="100%" stopColor="#4550EE" />
+                    </radialGradient>
+                    <path
+                      id="circlePath"
+                      d="
+          M150 150
+          m-60 0
+          a60 60 0 1 1 120 0
+          a60 60 0 1 1 -120 0
+        "
+                    />
+                  </defs>
+
+                  <circle
+                    cx="150"
+                    cy="150"
+                    r="80"
+                    fill="white"
+                    stroke="url(#circleGrad)"
+                    strokeWidth="2"
+                  />
+
+                  <text
+                    fill="black"
+                    fontSize="16"
+                    fontWeight="600"
+                    letterSpacing="5.8"
+                    transform="rotate(-70 150 150)"
+                  >
+                    <textPath href="#circlePath">
+                      {lang("circle_text")}
+                    </textPath>
+                  </text>
+                </svg>
+
+                <div
+                  className="
+      absolute left-1/2 top-1/2
+      -translate-x-1/2 -translate-y-1/2
+      h-[50px] w-[50px]
+      bg-[#dad9d9]
+      shadow-lg shadow-[#4550EE]/15
+      [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%]
+    "
                 ></div>
               </div>
             </div>

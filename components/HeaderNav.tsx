@@ -24,7 +24,7 @@ export default function HeaderMenu({ navItems }: NavProps) {
         aria-label="Global"
         className="mx-auto h-20 flex max-w-7xl items-center justify-between p-6 lg:px-8 sm:gap-40"
       >
-        <div className="flex text-white lg:flex-1">
+        <div className="flex text-black dark:text-white lg:flex-1">
           <Link href={"/"}>Logo</Link>
         </div>
         <PopoverGroup className="hidden lg:flex lg:gap-x-12">

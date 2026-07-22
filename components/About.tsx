@@ -19,7 +19,10 @@ export default function About() {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="about" className="sm:py-60 py-15 px-5 sm:px-8 bg-card/20">
+    <section
+      id="about"
+      className="sm:py-30 py-15 px-5 sm:px-8 bg-[#FAFAFB] dark:bg-card/20"
+    >
       <motion.div
         className="max-w-360 mx-auto flex flex-col lg:flex-row items-center gap-20"
         ref={ref}
@@ -29,13 +32,13 @@ export default function About() {
       >
         <div className="lg:w-[50%] flex flex-col gap-4">
           <div className="flex items-center gap-4 mb-5">
-            <div className="h-px w-24 bg-gradient-to-l from-transparent via-cyan-400/70 to-cyan-400" />
-            <span className="text-cyan-400 uppercase tracking-[0.35em] text-xs font-semibold">
+            <div className="h-px w-24 bg-gradient-to-l from-transparent via-blue-600/70 to-blue-600 dark:via-cyan-400/70 dark:to-cyan-400" />
+            <span className="dark:text-cyan-400 text-blue-600 uppercase tracking-[0.35em] text-xs font-semibold">
               who i am
             </span>
           </div>
           <h2 className="text-5xl font-bold mb-2">
-            <span className="text-[#000] dark:text-[#0022ca]">
+            <span className=" text-[#0e63b8] dark:text-[#0022ca]">
               {lang("about_title_span")}{" "}
             </span>
             {lang("about_title")}
@@ -54,11 +57,14 @@ export default function About() {
               />
             ))}
           </div>
-          <div className="w-full bg-gradient-to-b from-[#13161B] via-[#0F1217] to-[#0B0D11] px-5 py-8">
+          <div className="w-full border bg-[#ffffff] dark:bg-gradient-to-b dark:from-[#13161B] dark:via-[#0F1217] dark:to-[#0B0D11] px-5 py-8">
             <div className="flex flex-col gap-1 text-sm sm:text-lg text-[#a39e9e]">
               <p>
-                const <span className="text-white">developer</span> ={" "}
-                <span className="text-cyan-400/70">{`{`}</span>
+                const{" "}
+                <span className="text-blue-600 dark:text-white font-bold">
+                  developer
+                </span>{" "}
+                = <span className="text-cyan-400/70">{`{`}</span>
               </p>
               <p>
                 skills: [{" "}

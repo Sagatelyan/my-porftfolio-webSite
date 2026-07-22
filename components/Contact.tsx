@@ -16,19 +16,24 @@ export default function Contact() {
     {
       id: 1,
       icon: "mess-icon.png",
+      icon_dark: "mess-icon-dark.png",
       title: "Email",
       subtitle: "hello@developer.com",
     },
     {
       id: 2,
       icon: "loc-icon.png",
+      icon_dark: "loc-icon-dark.png",
       title: "Location",
       subtitle: "Yerevan, Armenia",
     },
   ];
 
   return (
-    <section id="contact" className="py-15 sm:py-28 px-6 bg-card/20">
+    <section
+      id="contact"
+      className="py-15 sm:py-28 px-6 bg-[#FAFAFB] dark:bg-card/20"
+    >
       <motion.div
         className="w-full flex flex-col items-center justify-center mb-20"
         ref={ref}
@@ -38,7 +43,7 @@ export default function Contact() {
       >
         <HeadTitle value="connect" />
         <h3 className="text-4xl md:text-5xl font-bold mb-4">
-          <span className="text-[#000] dark:text-[#0022ca]">
+          <span className="text-[#0e63b8] dark:text-[#0022ca]">
             {lang("contact_title_span")}{" "}
           </span>
           {lang("contact_title")}
@@ -56,14 +61,19 @@ export default function Contact() {
             {boxes.map((box) => (
               <div
                 key={box.id}
-                className="w-full p-3 sm:p-5 bg-[#0E0E11] border-1 border-[#303035] transition duration-300 hover:border-cyan-400/70"
+                className="w-full p-3 sm:p-5 dark:bg-[#0E0E11] border-1 dark:border-[#303035] transition duration-300 hover:border-blue-600/90 dark:hover:border-cyan-400/70"
               >
                 <div className="flex items-center gap-5">
-                  <div className="w-8 h-8 sm:w-10 sm:h-10 border-1 border-[#222224] flex justify-center items-center bg-[#0E0E11] border-cyan-400/70">
+                  <div className="w-8 h-8 sm:w-10 sm:h-10 bg-[#f4f4f4] border-1 dark:border-[#222224] flex justify-center items-center dark:bg-[#0E0E11] dark:border-cyan-400/70">
                     <img
                       src={box.icon}
                       alt="icon"
-                      className="w-4 sm:w-5 select-none"
+                      className="w-4 sm:w-5 select-none hidden dark:block"
+                    />
+                    <img
+                      src={box.icon_dark}
+                      alt="icon"
+                      className="w-4 sm:w-5 select-none block dark:hidden"
                     />
                   </div>
                   <div className="flex flex-col g-1 sm:gap-2">
