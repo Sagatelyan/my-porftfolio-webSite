@@ -5,6 +5,7 @@ import { NextIntlClientProvider, useLocale } from "next-intl";
 import { ThemeProvider } from "../components/providers/theme-provider";
 import { cn } from "@/lib/utils";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -55,6 +56,7 @@ export default function RootLayout({
             <div className="flex flex-col overflow-hidden min-h-full">
               <Header />
               {children}
+              <Footer/>
             </div>
           </ThemeProvider>
         </NextIntlClientProvider>

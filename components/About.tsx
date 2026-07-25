@@ -37,7 +37,7 @@ export default function About() {
               who i am
             </span>
           </div>
-          <h2 className="text-5xl font-bold mb-2">
+          <h2 className="text-4xl md:text-5xl font-bold mb-2 leading-13">
             <span className=" text-[#0e63b8] dark:text-[#0022ca]">
               {lang("about_title_span")}{" "}
             </span>

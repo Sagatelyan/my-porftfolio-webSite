@@ -3,7 +3,8 @@
     "headeritem_1": "Home",
     "headeritem_2": "Skills",
     "headeritem_3": "About",
-    "headeritem_4": "Contact"
+    "headeritem_4": "Contact",
+    "headeritem_5": "Portfolio"
   },
   "HomePage": {
     "title": "This is your Fronted Developer",
@@ -28,11 +29,16 @@
     "work_process_card_4": "Prototype",
     "work_process_card_5": "Qualitative test",
     "work_process_card_6": "Quantitative test",
+    "portfolio_title": "Projects",
+    "portfolio_title_span": "My Completed",
+    "portfolio_subtitle": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.",
+    "portfolio_button": "View All Projects",
     "contact_title": "Touch",
     "contact_title_span": "Get In",
     "contact_name_input": "Name",
     "contact_email_input": "Email",
     "contact_textarea": "Message",
-    "contact_button": "Send Message"
+    "contact_button": "Send Message",
+    "footer_subtitle": "Built with Next JS and Tailwind CSS."
   }
 }

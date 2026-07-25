@@ -16,13 +16,55 @@ import {
 import HeadTitle from "./HeadTitle";
 
 const SKILLS = [
-  { name: "HTML5", icon: SiHtml5, level: 99, color: "#E34F26" },
-  { name: "CSS3", icon: SiCss, level: 95, color: "#1572B6" },
-  { name: "JavaScript", icon: SiJavascript, level: 92, color: "#F7DF1E" },
-  { name: "TypeScript", icon: SiTypescript, level: 88, color: "#3178C6" },
-  { name: "TailwindCSS", icon: SiTailwindcss, level: 90, color: "#06B6D4" },
-  { name: "Next.js", icon: SiNextdotjs, level: 87, color: "" },
-  { name: "React", icon: SiReact, level: 84, color: "#61DAFB" },
+  {
+    name: "HTML5",
+    icon: SiHtml5,
+    level: 99,
+    color: "#E34F26",
+    icon_color: "#E34F26",
+  },
+  {
+    name: "CSS3",
+    icon: SiCss,
+    level: 95,
+    color: "#1572B6",
+    icon_color: "#1572B6",
+  },
+  {
+    name: "JavaScript",
+    icon: SiJavascript,
+    level: 92,
+    color: "#F7DF1E",
+    icon_color: "#F7DF1E",
+  },
+  {
+    name: "TypeScript",
+    icon: SiTypescript,
+    level: 88,
+    color: "#3178C6",
+    icon_color: "#3178C6",
+  },
+  {
+    name: "TailwindCSS",
+    icon: SiTailwindcss,
+    level: 90,
+    color: "#06B6D4",
+    icon_color: "#06B6D4",
+  },
+  {
+    name: "Next.js",
+    icon: SiNextdotjs,
+    level: 87,
+    color: "#ffffff",
+    icon_color: "",
+  },
+  {
+    name: "React",
+    icon: SiReact,
+    level: 84,
+    color: "#61DAFB",
+    icon_color: "#61DAFB",
+  },
 ];
 
 export function Skills() {
@@ -72,7 +114,7 @@ export function Skills() {
                     className="w-10 h-10 flex items-center justify-center border border-border/60 group-hover:border-[#0c5fbf] transition-colors"
                     style={{ background: "rgba(255,255,255,0.03)" }}
                   >
-                    <Icon size={22} style={{ color: skill.color }} />
+                    <Icon size={22} style={{ color: skill.icon_color }} />
                   </div>
                   <div className="flex-1">
                     <div className="flex justify-between items-center mb-2">

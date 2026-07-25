@@ -30,23 +30,20 @@ export default function Contact() {
   ];
 
   return (
-    <section
-      id="contact"
-      className="py-15 sm:py-28 px-6 bg-[#FAFAFB] dark:bg-card/20"
-    >
+    <section id="contact" className="py-15 sm:py-28 px-6">
       <motion.div
-        className="w-full flex flex-col items-center justify-center mb-20"
+        className="w-full flex flex-col text-center items-center justify-center mb-5 sm:mb-20"
         ref={ref}
         initial={{ opacity: 0, y: 30 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.7 }}
       >
         <HeadTitle value="connect" />
-        <h3 className="text-4xl md:text-5xl font-bold mb-4">
+        <h3 className="text-4xl leading-13 md:text-5xl font-bold mb-4">
+          {lang("contact_title_span")}{" "}
           <span className="text-[#0e63b8] dark:text-[#0022ca]">
-            {lang("contact_title_span")}{" "}
+            {lang("contact_title")}
           </span>
-          {lang("contact_title")}
         </h3>
       </motion.div>
       <div className="max-w-360 mx-auto flex flex-col lg:flex-row items-center gap-20">
