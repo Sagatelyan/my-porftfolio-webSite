@@ -18,7 +18,7 @@ export default function Home() {
       className="max-w-360 m-auto px-2 pt-60 lg:pt-90 pb-0 sm:pb-40"
     >
       <motion.div
-        className="max-w-340 min-h-205 lg:min-h-80 flex gap:0 sm:gap-15 flex-col items-center px-10
+        className="max-w-340 min-h-205 lg:min-h-80 flex gap:0 sm:gap-15 flex-col items-center px-3 sm:px-10
         dark:bg-[linear-gradient(232.96deg,_#17171A_27.06%,_rgba(23,23,26,0)_92.12%)]
         relative lg:flex-row lg:gap-0 lg:h-80"
         ref={ref}
@@ -33,7 +33,7 @@ export default function Home() {
               !
             </span>
           </h1>
-          <h1 className="text-3xl lg:text-5xl lg:leading-16 leading-12">
+          <h1 className="text-2xl lg:text-5xl lg:leading-16 leading-12">
             {lang("title")} <br />
             <span className="text-[#0e63b8] dark:text-[#0022ca] font-bold">
               {lang("title_span")}
@@ -42,7 +42,7 @@ export default function Home() {
           <p className="text-[14px] sm:text-[16px] text-[#a9a9a9] mb-2 sm:mb-6">
             {lang("subtitle")}
           </p>
-          <div className="flex items-center flex-col pt-5 sm:flex-row gap-8">
+          <div className="flex items-center flex-col pt-5 sm:flex-row gap-3 sm:gap-8">
             <Link
               href="/portfolio"
               className="flex font-bold items-center justify-center text-sm sm:text-[16px] gap-3 duration-400 hover:gap-5 p-3"
@@ -59,35 +59,35 @@ export default function Home() {
             </a>
           </div>
         </div>
-        <div className="w-full lg:w-[40%] lg:min-w-150 min-w-110 aspect-video rounded-t-full flex items-center justify-center bg-[#ebeaeab4] absolute right-0 bottom-[0%] dark:bg-transparent sm:bg-[#ebeaeab4] md:bg-transparent lg:bg-[#ebeaeab4]">
+        <div className="w-full lg:w-[40%] lg:min-w-150 md:min-w-130 sm:min-w-110 min-w-100 aspect-video rounded-t-full flex items-center justify-center bg-[#ebeaeab4] absolute right-0 bottom-[0%] dark:bg-transparent sm:bg-[#ebeaeab4] md:bg-transparent lg:bg-[#ebeaeab4]">
           <div
             className="
-            w-[60%] lg:w-full min-w-130 aspect-square
+            w-[60%] lg:w-full md:min-w-130 sm:min-w-110 min-w-100 aspect-square
             bg-center bg-no-repeat bg-cover bg-[url('/main-me.png')] absolute bottom-0"
           >
             <motion.div
-              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute sm:left-0 left-10 top-20"
+              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute sm:left-0 left-10 sm:top-20 top-40"
               ref={ref}
               initial={{ scale: 0 }}
               animate={inView ? { scale: 1 } : {}}
               transition={{ duration: 0.5, delay: 1 }}
             ></motion.div>
             <motion.div
-              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute right-10 bottom-60"
+              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute right-2 sm:right-10 bottom-50 sm:bottom-60"
               ref={ref}
               initial={{ scale: 0 }}
               animate={inView ? { scale: 1 } : {}}
               transition={{ duration: 0.8, delay: 1 }}
             ></motion.div>
             <motion.div
-              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute right-30 top-10"
+              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute right-20 sm:right-30 top-3 sm:top-10"
               ref={ref}
               initial={{ scale: 0 }}
               animate={inView ? { scale: 1 } : {}}
               transition={{ duration: 0.8, delay: 1 }}
             ></motion.div>
             <motion.div
-              className="w-20 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/figure.png')] absolute left-20 bottom-10"
+              className="w-20 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/figure.png')] absolute left-13 sm:left-20 bottom-10"
               ref={ref}
               initial={{ scale: 0 }}
               animate={inView ? { scale: 1 } : {}}
@@ -150,10 +150,10 @@ export default function Home() {
                   absolute left-1/2 top-1/2
                   -translate-x-1/2 -translate-y-1/2
                   h-[50px] w-[50px]
-                  bg-[#ffffff]
-                  [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%]
                   "
-                ></div>
+                >
+                  <img src="romb_icon_dark.png" alt="icon" />
+                </div>
               </div>
               <div className="relative dark:hidden block">
                 <svg viewBox="0 0 300 300" className="w-72 h-72">
@@ -198,14 +198,13 @@ export default function Home() {
 
                 <div
                   className="
-      absolute left-1/2 top-1/2
-      -translate-x-1/2 -translate-y-1/2
-      h-[50px] w-[50px]
-      bg-[#dad9d9]
-      shadow-lg shadow-[#4550EE]/15
-      [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%]
-            "
-                ></div>
+                  absolute left-1/2 top-1/2
+                  -translate-x-1/2 -translate-y-1/2
+                  h-[50px] w-[50px]
+                "
+                >
+                  <img src="romb_icon.png" alt="icon" />
+                </div>
               </div>
             </motion.div>
           </div>
