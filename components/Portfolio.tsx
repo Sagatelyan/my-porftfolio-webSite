@@ -6,11 +6,12 @@ import { useTranslations } from "next-intl";
 import { useRef } from "react";
 import HeadTitle from "./HeadTitle";
 import InfiniteCarousel from "./InfiniteCarousel";
+import Link from "next/link";
 
 export default function Portfolio() {
   const lang = useTranslations("HomePage");
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-100px" });
+  const inView = useInView(ref, { once: true, margin: "30px" });
   return (
     <section
       id="portfolio"
@@ -34,15 +35,18 @@ export default function Portfolio() {
       </motion.div>
       <div className="relative">
         <InfiniteCarousel />
-        <div className="w-full h-full flex justify-center items-center bg-[#eee8e8a8] dark:bg-[#141414a8] absolute left-0 top-0 z-10">
-          <a
-            href="#"
+        <div className="w-full h-full flex justify-center items-center bg-[#eee8e870] dark:bg-[#1414149a] absolute left-0 top-0 z-10">
+          <motion.span
+            ref={ref}
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={inView ? { opacity: 1, scale: 1 } : {}}
+            transition={{ duration: 0.5 }}
             className="text-sm font-bold sm:text-[16px] cursor-pointer
               bg-[linear-gradient(93.66deg,_#194BFD_-15.33%,_#AD13FB_139.21%)]
-              px-6 py-3 rounded-3xl duration-300 hover:opacity-[0.75] text-white"
+              px-6 py-3 rounded-3xl duration-300 hover:brightness-75 text-white"
           >
-            {lang("portfolio_button")}
-          </a>
+            <Link href="/portfolio">{lang("portfolio_button")}</Link>
+          </motion.span>
         </div>
       </div>
     </section>

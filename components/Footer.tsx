@@ -7,22 +7,27 @@ import { FaGithub } from "react-icons/fa";
 import { FaVk } from "react-icons/fa6";
 import { AiFillTikTok } from "react-icons/ai";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 export default function Footer() {
   const lang = useTranslations("HomePage");
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-100px" });
+  const inView = useInView(ref, { once: true });
   return (
-    <div className="border-t-1 border-[#E0E4E9] dark:border-[#2e2e2f] w-full">
-      <motion.div
-        className="mx-auto py-10 flex max-w-7xl items-center flex-col gap-5 sm:flex-row justify-between p-6 lg:px-8"
-        ref={ref}
-        initial={{ opacity: 0, y: 10 }}
-        animate={inView ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.7 }}
-      >
+    <motion.div
+      className="border-t-1 border-[#9fa1a1] dark:border-[#2e2e2f] w-full"
+      ref={ref}
+      initial={{ opacity: 0, y: 40 }}
+      animate={inView ? { opacity: 1, y: 0 } : {}}
+      transition={{ duration: 0.8 }}
+    >
+      <div className="mx-auto py-5 flex max-w-7xl items-center flex-col gap-5 sm:flex-row justify-between p-6 lg:px-8">
         <div>
-          <h5 className="text-2xl font-bold">Logo</h5>
+          <h5 className="text-2xl font-bold">
+            <Link href="/">
+              <img src="../logo.png" alt="logo" className="w-15 select-none" />
+            </Link>
+          </h5>
         </div>
         <div>
           <p className="text-sm italic text-[#9e9d9d]">
@@ -49,7 +54,7 @@ export default function Footer() {
             <AiFillTikTok size={20} />
           </a>
         </div>
-      </motion.div>
-    </div>
+      </div>
+    </motion.div>
   );
 }

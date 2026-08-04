@@ -15,7 +15,7 @@ export default function HeaderMenuItem({
     <li className="list-none">
       <Link
         href={path}
-        className="text-sm/6 font-semibold text-black dark:text-white"
+        className="text-sm/6 p-2 font-semibold text-black dark:text-white"
       >
         {title}
       </Link>

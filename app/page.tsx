@@ -1,7 +1,9 @@
 import About from "@/components/About";
 import Contact from "@/components/Contact";
-import Main from "@/components/Main";
+import Header from "@/components/Header";
+import Home from "@/components/Home";
 import Portfolio from "@/components/Portfolio";
+import { ThemeProvider } from "@/components/providers/theme-provider";
 import { Skills } from "@/components/Skils";
 import { useTranslations } from "next-intl";
 
@@ -10,11 +12,21 @@ export default function HomePage() {
 
   return (
     <>
-      <Main />
-      <About />
-      <Skills />
-      <Portfolio />
-      <Contact />
+      <ThemeProvider
+        attribute="class"
+        defaultTheme="system"
+        enableSystem
+        disableTransitionOnChange
+      >
+        <div className="flex flex-col overflow-hidden min-h-full">
+          <Header />
+          <Home />
+          <About />
+          <Skills />
+          <Portfolio />
+          <Contact />
+        </div>
+      </ThemeProvider>
     </>
   );
 }

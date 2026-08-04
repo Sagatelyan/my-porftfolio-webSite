@@ -6,17 +6,32 @@ import { useInView } from "framer-motion";
 import { motion } from "framer-motion";
 import { useRef } from "react";
 
-const aboutBoxes = [
-  { id: 1, icon: "tec-icon.png", title: "7+", subtitle: "Technologies" },
-  { id: 2, icon: "year-icon.png", title: "3+", subtitle: "Years" },
-  { id: 3, icon: "proj-icon.png", title: "20+", subtitle: "Projects" },
-];
-
 export default function About() {
   const lang = useTranslations("HomePage");
 
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
+
+  const aboutBoxes = [
+    {
+      id: 1,
+      icon: "tec-icon.png",
+      title: "7+",
+      subtitle: lang("about_box_title_1"),
+    },
+    {
+      id: 2,
+      icon: "year-icon.png",
+      title: "3+",
+      subtitle: lang("about_box_title_2"),
+    },
+    {
+      id: 3,
+      icon: "proj-icon.png",
+      title: "20+",
+      subtitle: lang("about_box_title_3"),
+    },
+  ];
 
   return (
     <section
@@ -43,8 +58,7 @@ export default function About() {
             </span>
             {lang("about_title")}
           </h2>
-          <p className="text-[#a9a9a9] leading-7">{lang("about_subtitle1")}</p>
-          <p className="text-[#a9a9a9] leading-7">{lang("about_subtitle2")}</p>
+          <p className="text-[#a9a9a9] leading-7">{lang("about_subtitle")}</p>
         </div>
         <div>
           <div className="flex flex-wrap lg:flex-nowrap justify-center items-center gap-10 mb-10">

@@ -17,14 +17,14 @@ export default function Contact() {
       id: 1,
       icon: "mess-icon.png",
       icon_dark: "mess-icon-dark.png",
-      title: "Email",
+      title: lang("contact_box_title_1"),
       subtitle: "hello@developer.com",
     },
     {
       id: 2,
       icon: "loc-icon.png",
       icon_dark: "loc-icon-dark.png",
-      title: "Location",
+      title: lang("contact_box_title_2"),
       subtitle: "Yerevan, Armenia",
     },
   ];

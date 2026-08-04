@@ -7,9 +7,10 @@
     "headeritem_5": "Portfolio"
   },
   "HomePage": {
-    "title": "This is your Fronted Developer",
+    "title—hello": "Hello",
+    "title": "This is your Frontend Developer",
     "title_span": "ARTAK SAGATELYAN",
-    "subtitle": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
+    "subtitle": "I build fast, responsive, and pixel-perfect web applications with React, Next.js, and modern frontend technologies. Every interface is designed to feel smooth, intuitive, and reliable across all devices. I focus on clean architecture, performance, and attention to every detail—so your product looks professional from the very first impression.",
     "main_button": "Discuss for Projects",
     "main_link": "View Portfolios",
     "circle_text": "100% skiled in Frontent Dev",
@@ -18,20 +19,13 @@
     "skill_subtitle": "Tools I use to build the web",
     "about_title": "Me",
     "about_title_span": "About",
-    "about_subtitle1": "I am a passionate frontend engineer specializing in React, Next.js, and modern web technologies. I build interfaces that are not just functional, but feel alive.",
-    "about_subtitle2": "With a deep understanding of HTML, CSS, and JavaScript, I bridge the gap between design and engineering to create pixel-perfect, accessible, and performant applications.",
-    "work_process_title": "process",
-    "work_process_title_span": "My work",
-    "work_process_subtitle": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.",
-    "work_process_card_1": "Empathize",
-    "work_process_card_2": "Define",
-    "work_process_card_3": "Ideate",
-    "work_process_card_4": "Prototype",
-    "work_process_card_5": "Qualitative test",
-    "work_process_card_6": "Quantitative test",
+    "about_subtitle": "I create digital solutions that help businesses look professional and connect with their customers more easily. In every project, I focus not only on the design but also on usability, clear structure, and quality. I take my work seriously, follow deadlines, and always try to deliver the best possible result for my clients. My goal is to create products that bring real value and help businesses reach their goals.",
+    "about_box_title_1": "Technologies",
+    "about_box_title_2": "Years",
+    "about_box_title_3": "Projects",
     "portfolio_title": "Projects",
     "portfolio_title_span": "My Completed",
-    "portfolio_subtitle": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.",
+    "portfolio_subtitle": "Here you can take a closer look at my projects and see the way I approach building digital solutions.",
     "portfolio_button": "View All Projects",
     "contact_title": "Touch",
     "contact_title_span": "Get In",
@@ -39,6 +33,62 @@
     "contact_email_input": "Email",
     "contact_textarea": "Message",
     "contact_button": "Send Message",
-    "footer_subtitle": "Built with Next JS and Tailwind CSS."
+    "contact_box_title_1": "EMAIL",
+    "contact_box_title_2": "LOCATION",
+    "footer_subtitle": "Built with Next.js и Tailwind CSS."
+  },
+  "Projects": {
+    "code": "Code",
+    "card_demo": "Demo",
+    "git": "View Project",
+    "demo": "Source Code",
+    "technalogies": "Technalogies",
+    "features": "Implemented Features",
+
+    "real-estate-landing-page": {
+      "category": "WebSite",
+      "title": "Estatein",
+      "subtitle_span": "Real Estate Website",
+      "description": "For this project, I developed a responsive real estate agency website based on a ready-made Figma design. The main goal was to accurately convert the design into code while preserving the structure, spacing, typography, and visual details. I implemented pixel-perfect development using modern frontend technologies and created a clean component-based architecture. Special attention was paid to responsiveness to ensure the website works correctly on mobile devices, tablets, and desktops. The interface includes property listings, customer reviews, an FAQ section, and other informative blocks. I also added smooth animations and interactive elements to improve the overall user experience. The project code was optimized for performance and easy future maintenance. As a result, I created a modern, fast, and fully responsive website that closely matches the original design.",
+      "subtitle": "Developed a responsive interfalanding-pagece for a real estate website based on a Figma design. Implemented a modern, pixel-perfect frontend with a focus on performance, usability, and accurate design implementation.",
+      "date": "September 2025",
+      "time": "3 day"
+    },
+    "modern-admin-dashboard-landing-page": {
+      "category": "Admin Dashboard",
+      "title": "Dashboard",
+      "subtitle_span": "Modern Admin Dashboard",
+      "description": "This project is a modern and fully responsive admin dashboard created to simplify business and application management. The interface includes interactive charts, visitor statistics, revenue analytics, browser usage reports, transaction history, and a task management system. The dashboard features a collapsible sidebar, dark theme, organized navigation, and a clean card-based layout for improved usability. Every section was designed with a focus on performance, readability, and user experience, making it suitable for SaaS platforms, CRM systems, analytics panels, and administrative web applications.",
+      "subtitle": "A responsive and feature-rich admin dashboard designed for analytics, project management, user monitoring, and business insights. Built with a clean UI and interactive data visualizations for an efficient management experience.",
+      "date": "May 2025",
+      "time": "2 day"
+    },
+    "ai-startup-kit-seo-saas-landing-page": {
+      "category": "AI",
+      "title": "AI Startup Kit",
+      "subtitle_span": "Modern AI-Powered SEO SaaS Landing Page",
+      "description": "This project is a modern and fully responsive admin dashboard created to simplify business and application management. The interface includes interactive charts, visitor statistics, revenue analytics, browser usage reports, transaction history, and a task management system. The dashboard features a collapsible sidebar, dark theme, organized navigation, and a clean card-based layout for improved usability. Every section was designed with a focus on performance, readability, and user experience, making it suitable for SaaS platforms, CRM systems, analytics panels, and administrative web applications.",
+      "subtitle": "A responsive and feature-rich admin dashboard designed for analytics, project management, user monitoring, and business insights. Built with a clean UI and interactive data visualizations for an efficient management experience.",
+      "date": "May 2025",
+      "time": "2 day"
+    },
+    "kropp-crossfit-fitness-gym-landing-page": {
+      "category": "Landing Page",
+      "title": "KROPP",
+      "subtitle_span": "Modern CrossFit & Fitness Gym Landing Page",
+      "description": "This project is a modern and fully responsive admin dashboard created to simplify business and application management. The interface includes interactive charts, visitor statistics, revenue analytics, browser usage reports, transaction history, and a task management system. The dashboard features a collapsible sidebar, dark theme, organized navigation, and a clean card-based layout for improved usability. Every section was designed with a focus on performance, readability, and user experience, making it suitable for SaaS platforms, CRM systems, analytics panels, and administrative web applications.",
+      "subtitle": "A responsive and feature-rich admin dashboard designed for analytics, project management, user monitoring, and business insights. Built with a clean UI and interactive data visualizations for an efficient management experience.",
+      "date": "May 2025",
+      "time": "2 day"
+    },
+    "ui-ux-designer-portfolio-website": {
+      "category": "Portfolio",
+      "title": "Personal Portfolio",
+      "subtitle_span": "Personal Portfolio Website for UI/UX Designer",
+      "description": "This project is a modern and fully responsive admin dashboard created to simplify business and application management. The interface includes interactive charts, visitor statistics, revenue analytics, browser usage reports, transaction history, and a task management system. The dashboard features a collapsible sidebar, dark theme, organized navigation, and a clean card-based layout for improved usability. Every section was designed with a focus on performance, readability, and user experience, making it suitable for SaaS platforms, CRM systems, analytics panels, and administrative web applications.",
+      "subtitle": "A responsive and feature-rich admin dashboard designed for analytics, project management, user monitoring, and business insights. Built with a clean UI and interactive data visualizations for an efficient management experience.",
+      "date": "March 2025",
+      "time": "1 day"
+    }
   }
 }

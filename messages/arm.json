@@ -1,12 +1,39 @@
 {
   "Header": {
-    "headeritem_1": "",
-    "headeritem_2": "",
-    "headeritem_3": "",
-    "headeritem_4": ""
+    "headeritem_1": "Գլխավոր",
+    "headeritem_3": "Իմ Մասին",
+    "headeritem_2": "Հմտություններ",
+    "headeritem_5": "Հետադարձ Կապ",
+    "headeritem_4": "Պորտֆոլիո"
   },
   "HomePage": {
     "title": "",
-    "description": ""
+    "title_span": "",
+    "subtitle": "",
+    "main_button": "",
+    "main_link": "",
+    "circle_text": "",
+    "skill_title": "",
+    "skill_title_span": "",
+    "skill_subtitle": "",
+    "about_title": "",
+    "about_title_span": "",
+    "about_subtitle": "",
+    "about_box_title_1": "",
+    "about_box_title_2": "",
+    "about_box_title_3": "",
+    "portfolio_title": "",
+    "portfolio_title_span": "",
+    "portfolio_subtitle": "",
+    "portfolio_button": "",
+    "contact_title": "",
+    "contact_title_span": "",
+    "contact_name_input": "",
+    "contact_email_input": "",
+    "contact_textarea": "",
+    "contact_button": "",
+    "contact_box_title_1": "",
+    "contact_box_title_2": "",
+    "footer_subtitle": ""
   }
 }

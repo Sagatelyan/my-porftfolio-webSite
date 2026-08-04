@@ -5,8 +5,9 @@ import { useTranslations } from "next-intl";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
-export default function Main() {
+export default function Home() {
   const lang = useTranslations("HomePage");
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
@@ -14,85 +15,91 @@ export default function Main() {
   return (
     <section
       id="home"
-      className="max-w-360 m-auto pt-60 px-2 lg:pt-90 mb-10 xl:mb-40 2xl:mb-70"
+      className="max-w-360 m-auto px-2 pt-60 lg:pt-90 pb-0 sm:pb-40"
     >
       <motion.div
-        className="max-w-300 flex gap:0 sm:gap-15 flex-col items-center px-10
-        dark:bg-[linear-gradient(232.96deg,_#17171A_27.06%,_rgba(23,23,26,0)_92.12%)] relative lg:flex-row lg:gap-0 lg:h-80"
+        className="max-w-340 min-h-205 lg:min-h-80 flex gap:0 sm:gap-15 flex-col items-center px-10
+        dark:bg-[linear-gradient(232.96deg,_#17171A_27.06%,_rgba(23,23,26,0)_92.12%)]
+        relative lg:flex-row lg:gap-0 lg:h-80"
         ref={ref}
         initial={{ opacity: 0, y: 40 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.7 }}
       >
-        <div className="relative pt-10 absolute left-0 top-[-120px] sm:top-[-90px] lg:top-[-120px]">
+        <div className="relative lg:max-w-[55%] max-w-full pt-10 z-30 left-0 top-[-120px] sm:top-[-90px] lg:top-[-110px]">
+          <h1 className="text-3xl flex items-center gap-1 font-bold lg:text-5xl lg:leading-16 leading-12">
+            {lang("title—hello")}
+            <span className="text-5xl lg:text-7xl text-[#0e63b8] dark:text-[#0022ca] font-bold animate-caret-blink">
+              !
+            </span>
+          </h1>
           <h1 className="text-3xl lg:text-5xl lg:leading-16 leading-12">
             {lang("title")} <br />
             <span className="text-[#0e63b8] dark:text-[#0022ca] font-bold">
               {lang("title_span")}
             </span>
           </h1>
-          <p className="text-base text-[#a9a9a9] mb-6">{lang("subtitle")}</p>
+          <p className="text-[14px] sm:text-[16px] text-[#a9a9a9] mb-2 sm:mb-6">
+            {lang("subtitle")}
+          </p>
           <div className="flex items-center flex-col pt-5 sm:flex-row gap-8">
-            <button
+            <Link
+              href="/portfolio"
+              className="flex font-bold items-center justify-center text-sm sm:text-[16px] gap-3 duration-400 hover:gap-5 p-3"
+            >
+              {lang("main_link")} <ArrowRight />
+            </Link>
+            <a
+              href="#contact"
               className="text-sm font-bold sm:text-[16px] cursor-pointer
               bg-[linear-gradient(93.66deg,_#194BFD_-15.33%,_#AD13FB_139.21%)]
               px-6 py-3 rounded-3xl duration-300 hover:opacity-[0.75] text-white"
             >
               {lang("main_button")}
-            </button>
-            <a
-              href="#"
-              className="flex font-bold items-center justify-center text-sm sm:text-[16px] gap-3 duration-400 hover:gap-5 p-3"
-            >
-              {lang("main_link")} <ArrowRight />
             </a>
           </div>
         </div>
-        <div className="max-w-140 w-full relative">
-          <div className="relative w-full aspect-square">
-            <img
-              src="main-me.png"
-              alt="Me"
-              className="
-              absolute
-              w-full
-              h-auto
-              left-0
-              top-[-33%]
-              select-none
-              "
-            />
+        <div className="w-full lg:w-[40%] lg:min-w-150 min-w-110 aspect-video rounded-t-full flex items-center justify-center bg-[#ebeaeab4] absolute right-0 bottom-[0%] dark:bg-transparent sm:bg-[#ebeaeab4] md:bg-transparent lg:bg-[#ebeaeab4]">
+          <div
+            className="
+            w-[60%] lg:w-full min-w-130 aspect-square
+            bg-center bg-no-repeat bg-cover bg-[url('/main-me.png')] absolute bottom-0"
+          >
             <motion.div
-              className="w-[50px] h-[50px] sm:h-[80px] sm:w-[70px] bg-[#3b80c5] dark:bg-[#2845b8]
-         [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%] absolute right-0 top-0"
+              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute sm:left-0 left-10 top-20"
               ref={ref}
               initial={{ scale: 0 }}
               animate={inView ? { scale: 1 } : {}}
               transition={{ duration: 0.5, delay: 1 }}
             ></motion.div>
             <motion.div
-              className="h-[80px] w-[70px] bg-[#3b80c5] dark:bg-[#2845b8]
-         [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%] absolute bottom-45 left-[-50px] hidden sm:block
-         "
+              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute right-10 bottom-60"
               ref={ref}
               initial={{ scale: 0 }}
               animate={inView ? { scale: 1 } : {}}
               transition={{ duration: 0.8, delay: 1 }}
             ></motion.div>
             <motion.div
-              className="w-[50px] h-[50px] sm:h-[80px] sm:w-[70px] bg-[#3b80c5] dark:bg-[#2845b8]
-         [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%] absolute left-0 top-[-30px] "
+              className="w-15 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/romb_icon_dark.png')] absolute right-30 top-10"
               ref={ref}
               initial={{ scale: 0 }}
               animate={inView ? { scale: 1 } : {}}
-              transition={{ duration: 0.3, delay: 1 }}
+              transition={{ duration: 0.8, delay: 1 }}
             ></motion.div>
-            <img
-              src="shape.png"
-              alt="shape"
-              className="select-none absolute left-15 bottom-35 hidden sm:block"
-            />
-            <div className="flex items-center justify-center items-center absolute top-15 right-[-100px]  sm:right-[-40px] sm:top-40 z-10">
+            <motion.div
+              className="w-20 aspect-square bg-center bg-no-repeat bg-cover bg-[url('/figure.png')] absolute left-20 bottom-10"
+              ref={ref}
+              initial={{ scale: 0 }}
+              animate={inView ? { scale: 1 } : {}}
+              transition={{ duration: 0.8, delay: 2 }}
+            ></motion.div>
+            <motion.div
+              className="flex justify-center items-center absolute right-[-30px] bottom-[-40px]"
+              ref={ref}
+              initial={{ opacity: 0, rotate: 360 }}
+              animate={inView ? { opacity: 1, rotate: 0 } : {}}
+              transition={{ duration: 0.8, delay: 2 }}
+            >
               <div className="relative hidden dark:block">
                 <svg viewBox="0 0 300 300" className="w-72 h-72">
                   <radialGradient
@@ -197,10 +204,10 @@ export default function Main() {
       bg-[#dad9d9]
       shadow-lg shadow-[#4550EE]/15
       [mask:radial-gradient(#0000_71%,#000_72%)_10000%_10000%/99.5%_99.5%]
-    "
+            "
                 ></div>
               </div>
-            </div>
+            </motion.div>
           </div>
         </div>
       </motion.div>
