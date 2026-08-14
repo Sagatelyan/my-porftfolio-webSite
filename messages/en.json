@@ -46,7 +46,7 @@
     "features": "Implemented Features",
 
     "real-estate-landing-page": {
-      "category": "WebSite",
+      "category": "Landing",
       "title": "Estatein",
       "subtitle_span": "Real Estate Website",
       "description": "For this project, I developed a responsive real estate agency website based on a ready-made Figma design. The main goal was to accurately convert the design into code while preserving the structure, spacing, typography, and visual details. I implemented pixel-perfect development using modern frontend technologies and created a clean component-based architecture. Special attention was paid to responsiveness to ensure the website works correctly on mobile devices, tablets, and desktops. The interface includes property listings, customer reviews, an FAQ section, and other informative blocks. I also added smooth animations and interactive elements to improve the overall user experience. The project code was optimized for performance and easy future maintenance. As a result, I created a modern, fast, and fully responsive website that closely matches the original design.",
@@ -64,7 +64,7 @@
       "time": "2 day"
     },
     "ai-startup-kit-seo-saas-landing-page": {
-      "category": "AI",
+      "category": "Landing",
       "title": "AI Startup Kit",
       "subtitle_span": "Modern AI-Powered SEO SaaS Landing Page",
       "description": "This project is a modern and fully responsive admin dashboard created to simplify business and application management. The interface includes interactive charts, visitor statistics, revenue analytics, browser usage reports, transaction history, and a task management system. The dashboard features a collapsible sidebar, dark theme, organized navigation, and a clean card-based layout for improved usability. Every section was designed with a focus on performance, readability, and user experience, making it suitable for SaaS platforms, CRM systems, analytics panels, and administrative web applications.",

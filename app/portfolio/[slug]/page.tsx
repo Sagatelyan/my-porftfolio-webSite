@@ -10,7 +10,6 @@ import { LuCalendarRange } from "react-icons/lu";
 import { MdOutlineTimer } from "react-icons/md";
 
 import "react-photo-view/dist/react-photo-view.css";
-import { PhotoProvider, PhotoView } from "react-photo-view";
 import ImageViewer from "@/components/ImageViewer";
 
 interface Props {
@@ -110,7 +109,7 @@ export default async function PortfolioSingle({ params }: Props) {
               </div>
               <div className="flex sm:items-center flex-col sm:flex-row gap-6">
                 <a
-                  href={project.demo}
+                  href={project.git}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-6 py-2 rounded text-[15px] text-white bg-blue-600 dark:bg-cyan-600 flex items-center justify-center gap-2

@@ -40,8 +40,8 @@ export const projects = [
       "responsive design",
       "Dark/Light theme",
     ],
-    git: "#",
-    demo: "#",
+    git: "https://github.com/Sagatelyan/Estatein",
+    demo: "https://estatein-orcin.vercel.app/",
   },
   {
     id: 2,
@@ -72,8 +72,8 @@ export const projects = [
       "responsive design",
       "Dark/Light theme",
     ],
-    demo: "#",
-    git: "#",
+    git: "https://github.com/Sagatelyan/next-dashboard",
+    demo: "https://next-dashboard-oehwi17n3-kjvu.vercel.app",
   },
   {
     id: 3,
@@ -82,38 +82,6 @@ export const projects = [
     singleImg: "../single_project_3.png",
     skills: [
       {
-        title: "React JS",
-        icon: SiReact,
-        icon_color: "#61DAFB",
-      },
-      {
-        title: "CSS3",
-        icon: SiCss,
-        icon_color: "#1572B6",
-      },
-      {
-        title: "Shadcn UI",
-        icon: SiShadcnui,
-        icon_color: "",
-      },
-    ],
-    marks: [
-      "Clean and maintainable code",
-      "Pixel-perfect",
-      "Cross-browser compatibility",
-      "responsive design",
-      "Dark/Light theme",
-    ],
-    demo: "#",
-    git: "#",
-  },
-  {
-    id: 4,
-    slug: "kropp-crossfit-fitness-gym-landing-page",
-    img: "project_4.png",
-    singleImg: "../single_project_4.png",
-    skills: [
-      {
         title: "HTML5",
         icon: SiHtml5,
         icon_color: "#E34F26",
@@ -136,39 +104,71 @@ export const projects = [
       "responsive design",
       "Dark/Light theme",
     ],
-    demo: "#",
-    git: "#",
+    demo: "https://ai-startup-kit-five.vercel.app/",
+    git: "http://github.com/Sagatelyan/AI-Startup-Kit",
   },
-  {
-    id: 5,
-    slug: "ui-ux-designer-portfolio-website",
-    img: "project_5.png",
-    singleImg: "../single_project_5.png",
-    skills: [
-      {
-        title: "HTML5",
-        icon: SiHtml5,
-        icon_color: "#E34F26",
-      },
-      {
-        title: "CSS3",
-        icon: SiCss,
-        icon_color: "#1572B6",
-      },
-      {
-        title: "JavaScript",
-        icon: SiJavascript,
-        icon_color: "#F7DF1E",
-      },
-    ],
-    marks: [
-      "Clean and maintainable code",
-      "Pixel-perfect",
-      "Cross-browser compatibility",
-      "responsive design",
-      "Dark/Light theme",
-    ],
-    demo: "#",
-    git: "#",
-  },
+  // {
+  //   id: 4,
+  //   slug: "kropp-crossfit-fitness-gym-landing-page",
+  //   img: "project_4.png",
+  //   singleImg: "../single_project_4.png",
+  //   skills: [
+  //     {
+  //       title: "HTML5",
+  //       icon: SiHtml5,
+  //       icon_color: "#E34F26",
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       icon: SiCss,
+  //       icon_color: "#1572B6",
+  //     },
+  //     {
+  //       title: "JavaScript",
+  //       icon: SiJavascript,
+  //       icon_color: "#F7DF1E",
+  //     },
+  //   ],
+  //   marks: [
+  //     "Clean and maintainable code",
+  //     "Pixel-perfect",
+  //     "Cross-browser compatibility",
+  //     "responsive design",
+  //     "Dark/Light theme",
+  //   ],
+  //   demo: "#",
+  //   git: "#",
+  // },
+  // {
+  //   id: 5,
+  //   slug: "ui-ux-designer-portfolio-website",
+  //   img: "project_5.png",
+  //   singleImg: "../single_project_5.png",
+  //   skills: [
+  //     {
+  //       title: "HTML5",
+  //       icon: SiHtml5,
+  //       icon_color: "#E34F26",
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       icon: SiCss,
+  //       icon_color: "#1572B6",
+  //     },
+  //     {
+  //       title: "JavaScript",
+  //       icon: SiJavascript,
+  //       icon_color: "#F7DF1E",
+  //     },
+  //   ],
+  //   marks: [
+  //     "Clean and maintainable code",
+  //     "Pixel-perfect",
+  //     "Cross-browser compatibility",
+  //     "responsive design",
+  //     "Dark/Light theme",
+  //   ],
+  //   demo: "#",
+  //   git: "#",
+  // },
 ];
